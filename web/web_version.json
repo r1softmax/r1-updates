@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.24",
-  "notes": "User Manual (English + Hindi) added - open it from Help or About.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.24.r1wpatch",
+  "version": "3.1.25",
+  "notes": "Version display simplified. Improvements.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.25.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
   "published": "14-12-2026",
-  "setup_sha256": "18d04d7ce148c6d47f8a5b274e153560c6b348059e9d0a61448d057d908fe4bd",
+  "setup_sha256": "7236bbfb33a5c159469677416ebbe388e28f02473ab714903f4d8db6db496e95",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "84eb0d7203d582cb93ae141bd5d5e2879c24706c9964c93bf9d53372cfa5c121ecadb86a0ba23d9243bf426377a42566d3894bc7357adea4b5cda48d121e0108"
+  "sig": "21e4f7246d1c219b21921a0630a1432dbe5f825139c7d6f6b6d5554173679a731c7ec11f07dca25e9792bdfd27fddb40ac11e0896a2b5395eb52836bb818eb0f"
 }
