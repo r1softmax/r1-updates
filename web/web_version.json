@@ -1,0 +1,13 @@
+{
+  "product": "R1BBW",
+  "version": "3.1.22",
+  "notes": "R1 BankToBook Web - first release: faster start, tray icon, restart, update system.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.22.r1wpatch",
+  "min_loader": 1,
+  "latest_loader": 2,
+  "min_full_version": "0.0.0",
+  "published": "14-12-2026",
+  "setup_sha256": "53f3804f5d0d7b06fcfa8b6ed76042669018c06acb8d230d35bf81229599aa3f",
+  "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
+  "sig": "67216623c327f01d307d3bb19979247bcc0bd3122744d1a50d2301e82e3610497312ac294ee208a1a97ea4abb477a975812de51d7a112caf39eb7583c1701707"
+}
