@@ -1,9 +1,9 @@
 {
-  "version": "1.3.57",
-  "notes": "Web Version button now blinks until R1 BankToBook Web is installed - one click installs it.",
-  "released": "14-12-2026",
+  "version": "1.3.58",
+  "notes": "New Version 3 button - installs R1 BankToBook 3 in one click (free with your licence).",
+  "released": "15-12-2026",
   "patch_type": "dat",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/patches/R1BankToBook_v1_3_57_code.r1patch",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/patches/R1BankToBook_v1_3_58_code.r1patch",
   "min_loader": 0,
   "latest_loader": 3,
   "min_full_version": "0.0.0",
