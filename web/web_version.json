@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.26",
-  "notes": "Added SBI WhatsApp Banking statement format.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.26.r1wpatch",
+  "version": "3.1.27",
+  "notes": "Name simplified to R1 BankToBook.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.27.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
   "published": "15-12-2026",
-  "setup_sha256": "a88e987324a7eef8aea217638064c63c369ad1d08d203bb0015ac055a268e753",
+  "setup_sha256": "89527acd03307e492f1638bc57b35c01f140211618e0e1f73863a1c16cc12ddd",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "a0fddccd66b5358834c5285e49fb56790990d9196f268535c875513a37e70b7a752fc1c3a1e3c3e7a70dbf40294ef7d6a8236866d0be5e3dabd4a71c105eb30b"
+  "sig": "749a254b7793854547da5a1dcace401721401d442e76b5deeedff031cf895c46d69fba202c8feaba449073987c2d8e8d3e3200c8c74d4800997bddc3d21fb402"
 }
