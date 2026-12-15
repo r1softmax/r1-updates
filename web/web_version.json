@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.27",
-  "notes": "Name simplified to R1 BankToBook.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.27.r1wpatch",
+  "version": "3.1.28",
+  "notes": "New name: R1 BankToBooks.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.28.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
   "published": "15-12-2026",
-  "setup_sha256": "89527acd03307e492f1638bc57b35c01f140211618e0e1f73863a1c16cc12ddd",
+  "setup_sha256": "ea92ae5203641bae1b82c093c4120791716f39485174d0fce2e203646395114c",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "749a254b7793854547da5a1dcace401721401d442e76b5deeedff031cf895c46d69fba202c8feaba449073987c2d8e8d3e3200c8c74d4800997bddc3d21fb402"
+  "sig": "376b43991b20b6f2f6e1a6335ba49469b4c09366349c123e929f0e0672baf4b220cee7ab3b8cee1bdb8afd57b156e961223ef81206fded628a3037a27ecbdf07"
 }
