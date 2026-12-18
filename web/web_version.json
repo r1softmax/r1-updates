@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.29",
-  "notes": "User Manual and Restart App buttons now in the ribbon, next to Check Update.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.29.r1wpatch",
+  "version": "3.1.30",
+  "notes": "Tally box shows the number of ledgers fetched (Connected | N ledgers).",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.30.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
-  "published": "15-12-2026",
-  "setup_sha256": "dff9297af19b2a56abc365daa13a317eebda9157d61aa4a2786795afa0e2dc87",
+  "published": "18-12-2026",
+  "setup_sha256": "05c1dfa8596688d459b46bf2d13fde27b5fee976699bd09ccee0779e9b7aa768",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "76c5d6e20c7de78ae3a2bb7e1840d8c2e5dca701b7e9da36217089b16d50594d6635fff5c803beacac83b103d50700005a745e03e9a61f1ab5f9330698191f01"
+  "sig": "93d94f8bf72f4ac09382b213ae9955bcb734cb211129157d80815c347ee69d58e7c78543717015305d1ca347f05a55cbcd4aede9d0d55d0cfca4dda743117a0b"
 }
