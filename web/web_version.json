@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.32",
-  "notes": "Tally connection fixes: works with proxy/antivirus web filters, company names with '&', faster on localhost, clear help messages when Tally is not reachable.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.32.r1wpatch",
+  "version": "3.1.33",
+  "notes": "New Full Update button in the License window: reinstalls the complete latest version in one click.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.33.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
   "published": "20-12-2026",
-  "setup_sha256": "19e2710bb48249bb331c6b344540ed22a100a145da5274eea96e853a961762a0",
+  "setup_sha256": "472ff38735352b1a900ca9aa5f31d5db75d9560fa9667f1e1a268849a77f6bdb",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "8aad0dafd64f276ffc11d7d86e3340b03b835edc9a3b0ff75f4d726dceb5afc930e8ef94dd9147ec4f00e2378a231a9d25bc57f290b30e604fee00731a76690f"
+  "sig": "83861e260bdab6a0d996fa7c4ae72881ad72b805645ce2bfa3b7080d60ee34a9e4ee570078fe531b30b77228ade4aade761544e3ef54a7711daf9d739f3a5605"
 }
