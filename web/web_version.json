@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.31",
-  "notes": "Ledgers are filled only when you click Auto Suggest (no automatic filling on import).",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.31.r1wpatch",
+  "version": "3.1.32",
+  "notes": "Tally connection fixes: works with proxy/antivirus web filters, company names with '&', faster on localhost, clear help messages when Tally is not reachable.",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.32.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
-  "published": "18-12-2026",
-  "setup_sha256": "0b6d6a02cd23e7d18f50360003d086dd91050f15332adfd566656071890abf03",
+  "published": "20-12-2026",
+  "setup_sha256": "19e2710bb48249bb331c6b344540ed22a100a145da5274eea96e853a961762a0",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "df0841b0f4e9078f7f3eae216a1f1c83c5e846525e65ab56551623e626911531c8601e33acdc2005d449801f48e574233823eb23639143fd39234c05ee0e2407"
+  "sig": "8aad0dafd64f276ffc11d7d86e3340b03b835edc9a3b0ff75f4d726dceb5afc930e8ef94dd9147ec4f00e2378a231a9d25bc57f290b30e604fee00731a76690f"
 }
