@@ -1,13 +1,13 @@
 {
   "product": "R1BBW",
-  "version": "3.1.33",
-  "notes": "New Full Update button in the License window: reinstalls the complete latest version in one click.",
-  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.33.r1wpatch",
+  "version": "3.1.34",
+  "notes": "New: ICICI Digital Rupee (e-Rupee wallet) statements with full narration; Yes Bank CC/OD statements (were not read before).",
+  "patch_url": "https://raw.githubusercontent.com/r1softmax/r1-updates/main/web/R1BBWeb_3.1.34.r1wpatch",
   "min_loader": 1,
   "latest_loader": 2,
   "min_full_version": "0.0.0",
-  "published": "20-12-2026",
-  "setup_sha256": "472ff38735352b1a900ca9aa5f31d5db75d9560fa9667f1e1a268849a77f6bdb",
+  "published": "25-12-2026",
+  "setup_sha256": "4fb271f19e662e33e53a782a0bcea4b167f2bcc0b2bcd4a66d1aaddfd6251389",
   "setup_url": "https://github.com/r1softmax/r1-updates/releases/download/web-latest/R1BankToBookWeb_Setup.exe",
-  "sig": "83861e260bdab6a0d996fa7c4ae72881ad72b805645ce2bfa3b7080d60ee34a9e4ee570078fe531b30b77228ade4aade761544e3ef54a7711daf9d739f3a5605"
+  "sig": "4f30f4ab43c39fe7f9a6406730b964a1b6ff17c4b8b292d4012a3e0a09b0a64fd92003b075c5e6683a2b36e71aa903ef9dd9e2aab296a07714c436129b45890b"
 }
